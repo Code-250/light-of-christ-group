@@ -1,0 +1,117 @@
+# yaml-language-server: $schema=https://unpkg.com/@sveltia/cms/schema/sveltia-cms.json
+# Sveltia CMS for the Light of Christ Group site. Open /admin/ on the live site.
+# Every save is a commit to main; GitHub Actions then checks the songs (ChordSheetJS),
+# links (lychee) and quality (Lighthouse) and only publishes if everything passes.
+
+backend:
+  name: github
+  repo: Code-250/light-of-christ-group
+  branch: main
+  commit_messages:
+    create: "Add {{collection}} “{{slug}}” (CMS)"
+    update: "Update {{collection}} “{{slug}}” (CMS)"
+    delete: "Delete {{collection}} “{{slug}}” (CMS)"
+    uploadMedia: "Upload “{{path}}” (CMS)"
+    deleteMedia: "Delete “{{path}}” (CMS)"
+
+site_url: https://code-250.github.io/light-of-christ-group/
+display_url: https://code-250.github.io/light-of-christ-group/
+
+media_folder: /assets/covers
+public_folder: /assets/covers
+
+i18n:
+  structure: single_file
+  locales: [rw, en]
+  default_locale: rw
+
+collections:
+  - name: songs
+    label: Indirimbo / Songs
+    label_singular: Song
+    description: >-
+      Lyrics and chords. Put each chord in [square brackets] right before the syllable where it is played,
+      e.g. [G]Christ, whose glory [C]fills the [G]skies. Leave a blank line between verses.
+      Fill in Kinyarwanda first; English is optional (if it is empty the site shows the Kinyarwanda lyrics).
+    folder: /content/songs
+    format: json
+    extension: json
+    create: true
+    i18n: true
+    identifier_field: title
+    slug: "{{title}}"
+    summary: "{{title}} · {{key}}"
+    sortable_fields: [title]
+    fields:
+      - name: title
+        label: Title / Umutwe
+        widget: string
+        i18n: duplicate_if_empty
+      - name: key
+        label: Key
+        hint: The key the chords are written in. Musicians can switch key on the website.
+        widget: select
+        required: false
+        i18n: duplicate
+        options: ["C", "Db", "D", "Eb", "E", "F", "F#", "G", "Ab", "A", "Bb", "B",
+                  "Cm", "C#m", "Dm", "Ebm", "Em", "Fm", "F#m", "Gm", "G#m", "Am", "Bbm", "Bm"]
+      - name: credit
+        label: Credit / Abanditsi
+        hint: "e.g. Words & music: … · Copyright … or: Public domain"
+        widget: string
+        required: false
+        i18n: true
+      - name: lyrics
+        label: Lyrics & chords / Amagambo n'akorode
+        hint: "Chords in [brackets]: [G]Amazing [C]grace. Section titles: {c: Chorus}. Blank line between verses."
+        widget: text
+        required: false
+        i18n: true
+
+  - name: releases
+    label: Alubumu / Releases
+    label_singular: Release
+    description: Albums, EPs and singles. The Songs page lists them newest first with their songs in this order.
+    folder: /content/releases
+    format: json
+    extension: json
+    create: true
+    i18n: true
+    identifier_field: title
+    slug: "{{title}}"
+    summary: "{{title}} ({{year}})"
+    sortable_fields: [year, title]
+    fields:
+      - name: title
+        label: Title / Umutwe
+        widget: string
+        i18n: duplicate_if_empty
+      - name: type
+        label: Type
+        widget: select
+        i18n: duplicate
+        options:
+          - { label: Album / Alubumu, value: album }
+          - { label: EP, value: ep }
+          - { label: Single / Indirimbo imwe, value: single }
+      - name: year
+        label: Year / Umwaka
+        widget: number
+        value_type: int
+        min: 2000
+        max: 2100
+        i18n: duplicate
+      - name: cover
+        label: Cover image
+        hint: Square image, under 400 KB (JPG, PNG, WebP or SVG).
+        widget: image
+        i18n: duplicate
+      - name: songs
+        label: Songs (in order) / Indirimbo
+        widget: relation
+        collection: songs
+        multiple: true
+        value_field: "{{slug}}"
+        search_fields: [title]
+        display_fields: [title]
+        i18n: duplicate

@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.lighthouseci/
+.DS_Store
+# design reference captures and screenshots: local only, never published
+ref/
+out/
+.gstack/

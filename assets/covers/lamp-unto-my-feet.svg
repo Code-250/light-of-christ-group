@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Lamp Unto My Feet artwork">
+<defs><radialGradient id="g" cx="50%" cy="40%" r="72%"><stop offset="0" stop-color="#e9efe4"/><stop offset=".5" stop-color="#7f9c7a"/><stop offset="1" stop-color="#2f4630"/></radialGradient></defs>
+<rect width="600" height="600" fill="url(#g)"/><g stroke="#fbf5e6" stroke-linecap="round" fill="none" stroke-width="16"><path d="M200 400 C230 340 370 340 400 400 Z"/><path d="M400 380 L470 350"/></g><path d="M300 330 C318 290 318 260 300 215 C282 260 282 290 300 330Z" fill="#fff3cf"/>
+<text x="300" y="560" text-anchor="middle" font-family="Cardo, Georgia, serif" font-size="17" letter-spacing="7" fill="#fbf5e6">LAMP UNTO MY FEET</text>
+</svg>

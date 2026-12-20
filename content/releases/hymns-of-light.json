@@ -1,0 +1,26 @@
+{
+  "rw": {
+    "title": "Hymns of Light",
+    "type": "ep",
+    "year": 2024,
+    "cover": "/assets/covers/hymns-of-light.svg",
+    "songs": [
+      "christ-whose-glory-fills-the-skies",
+      "lead-kindly-light",
+      "the-light-of-the-world-is-jesus",
+      "joyful-joyful-we-adore-thee"
+    ]
+  },
+  "en": {
+    "title": "Hymns of Light",
+    "type": "ep",
+    "year": 2024,
+    "cover": "/assets/covers/hymns-of-light.svg",
+    "songs": [
+      "christ-whose-glory-fills-the-skies",
+      "lead-kindly-light",
+      "the-light-of-the-world-is-jesus",
+      "joyful-joyful-we-adore-thee"
+    ]
+  }
+}

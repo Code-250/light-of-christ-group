@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 868 868" role="img" aria-label="Morning Star album artwork">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="38%" r="70%"><stop offset="0" stop-color="#f6e7c1"/><stop offset=".45" stop-color="#c99a4b"/><stop offset="1" stop-color="#6e4a22"/></radialGradient>
+  </defs>
+  <rect width="868" height="868" fill="#cfc5a9"/>
+  <rect x="26" y="26" width="816" height="816" fill="url(#g)"/>
+  <g stroke="#fbf5e6" stroke-linecap="round" fill="none">
+    <path d="M436 170 C430 300 440 520 432 690" stroke-width="46"/>
+    <path d="M300 330 C380 318 480 322 572 312" stroke-width="40"/>
+  </g>
+  <g fill="#fbf5e6" opacity=".55"><circle cx="610" cy="240" r="6"/><circle cx="252" cy="560" r="4"/><circle cx="660" cy="520" r="3"/></g>
+  <text x="434" y="800" text-anchor="middle" font-family="Cardo, Georgia, serif" font-size="20" letter-spacing="9" fill="#fbf5e6">MORNING STAR · LIVE</text>
+</svg>

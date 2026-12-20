@@ -1,0 +1,20 @@
+{
+  "rw": {
+    "title": "Lamp Unto My Feet",
+    "type": "single",
+    "year": 2025,
+    "cover": "/assets/covers/lamp-unto-my-feet.svg",
+    "songs": [
+      "lamp-unto-my-feet"
+    ]
+  },
+  "en": {
+    "title": "Lamp Unto My Feet",
+    "type": "single",
+    "year": 2025,
+    "cover": "/assets/covers/lamp-unto-my-feet.svg",
+    "songs": [
+      "lamp-unto-my-feet"
+    ]
+  }
+}

@@ -1,0 +1,343 @@
+/* Self-hosted Google Fonts (SIL Open Font License 1.1): Cardo by David Perry, Mr Dafoe by Sudtipos.
+   Only the latin + latin-ext subsets; generated from fonts.googleapis.com css2. */
+@font-face { font-family: 'Cardo'; font-style: italic; font-weight: 400; font-display: swap; src: url(assets/fonts/cardo-400-italic-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Cardo'; font-style: italic; font-weight: 400; font-display: swap; src: url(assets/fonts/cardo-400-italic-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Cardo'; font-style: normal; font-weight: 400; font-display: swap; src: url(assets/fonts/cardo-400-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Cardo'; font-style: normal; font-weight: 400; font-display: swap; src: url(assets/fonts/cardo-400-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Cardo'; font-style: normal; font-weight: 700; font-display: swap; src: url(assets/fonts/cardo-700-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Cardo'; font-style: normal; font-weight: 700; font-display: swap; src: url(assets/fonts/cardo-700-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Mr Dafoe'; font-style: normal; font-weight: 400; font-display: swap; src: url(assets/fonts/mr-dafoe-400-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Mr Dafoe'; font-style: normal; font-weight: 400; font-display: swap; src: url(assets/fonts/mr-dafoe-400-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+/* Light of Christ Group: shared styles.
+   Layout rules mirror the reference: 80% container (max 1152px), desktop > 980px,
+   tablet 768-980px, phone < 768px, small phone < 480px. */
+:root {
+  --bg: #f2f0eb;
+  --ink: #000;
+  --ink-2: #303030;
+  --ink-3: #666;
+  --current: #666;
+  --focus: #8a5a12;
+  --max: 1152px;
+  --gutter: max(10vw, calc((100vw - var(--max)) / 2)); /* space left of the container */
+  --swing: cubic-bezier(.45, .05, .55, .95);            /* jQuery "swing" easing */
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  padding-top: 100px; /* room for the fixed desktop header */
+  background: var(--bg);
+  color: var(--ink);
+  font: 400 16px/1.7 Cardo, Georgia, "Times New Roman", serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+img { display: block; max-width: 100%; height: auto; }
+h1, h2, h3, h4, p, figure { margin: 0; }
+a { color: var(--ink-2); }
+.container { width: 80%; max-width: var(--max); margin: 0 auto; }
+
+/* ---------- Accessibility ---------- */
+.skip-link {
+  position: fixed; left: 16px; top: -60px; z-index: 200;
+  background: var(--ink); color: var(--bg); padding: 10px 16px; font-weight: 700; text-decoration: none;
+}
+.skip-link:focus { top: 16px; }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 4px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+/* ---------- Header (fixed on desktop, shrinks on scroll) ---------- */
+.site-header {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 50; height: 100px;
+  background: var(--bg);
+  transition: height .4s ease-in-out, box-shadow .4s ease-in-out;
+}
+.site-header.scrolled { height: 90px; box-shadow: 0 0 7px rgba(0, 0, 0, .1); }
+.main-nav ul {
+  list-style: none; margin: 0; padding: 24px 0 0; display: flex; justify-content: center; gap: 59px;
+  transition: padding .4s ease-in-out;
+}
+.site-header.scrolled .main-nav ul { padding-top: 19px; }
+.main-nav a, .footer-nav a {
+  font-size: 18px; font-weight: 700; line-height: 1; color: var(--ink-2);
+  text-decoration: none; display: inline-block; padding: 4px 0;
+  transition: opacity .4s ease-in-out;
+}
+.main-nav a:hover, .footer-nav a:hover { opacity: .7; }
+.main-nav a[aria-current="page"] { color: var(--current); }
+.menu-toggle { display: none; }
+
+.header-logo {
+  position: absolute; left: calc(var(--gutter) + 4px); top: 13px;
+  text-decoration: none; color: var(--ink); transition: transform .4s ease-in-out;
+}
+.site-header.scrolled .header-logo { transform: translateY(-5px); }
+.header-logo span { display: block; font-family: "Mr Dafoe", cursive; font-size: 36px; line-height: 75px; transform: rotate(-8deg); white-space: nowrap; }
+.header-logo + .main-nav ul { padding-left: 60px; }
+
+/* Home wordmark + headline */
+.logo { display: block; width: max-content; margin: 29px auto 0; text-decoration: none; color: var(--ink); }
+.logo span { display: block; font-family: "Mr Dafoe", cursive; font-size: 58px; line-height: 94px; transform: rotate(-8deg); white-space: nowrap; letter-spacing: -.5px; }
+h1 { margin-top: 31px; font-size: 112px; line-height: 1.28; font-weight: 400; text-align: center; letter-spacing: -.5px; }
+
+/* ---------- Section heading: bold word, rule, italic subtitle ---------- */
+h2 { font-size: 30px; line-height: 36px; font-weight: 700; padding-bottom: 10px; }
+h2 .rule { display: inline-block; width: 62px; height: 9px; vertical-align: middle; margin: 0 4px 0 8px; position: relative; top: -2px; }
+h2 .rule::before { content: ""; position: absolute; left: 0; right: 0; top: 4px; border-top: 1.5px solid var(--ink); }
+h2 .rule.long { width: 203px; }
+h2 em { font-style: italic; }
+
+.copy p, .prose p { padding-bottom: 1em; }
+.copy p:last-of-type, .prose p:last-child { padding-bottom: 0; }
+.copy .lead { font-weight: 700; }
+.copy a:not(.btn-link), .prose a:not(.btn-link) { font-weight: 700; text-decoration: none; transition: opacity .4s ease-in-out; }
+.copy a:not(.btn-link):hover, .prose a:not(.btn-link):hover { opacity: .7; }
+
+/* Text buttons: turn into a black block on hover, like the reference */
+.btn-link {
+  display: inline-block; margin-top: 10px; padding: 0;
+  font-size: 17px; font-weight: 700; line-height: 29px; color: var(--ink-2); text-decoration: none;
+  transition: all .3s;
+}
+.btn-link:hover, .btn-link:focus-visible { background: #030303; color: #fff; padding: 0 5px; opacity: .9; }
+
+/* ---------- Home (desktop) ---------- */
+.row-release {
+  margin-top: calc(2.4vw + 45px);
+  display: grid; grid-template-columns: 59.5fr 40.5fr; column-gap: 80px; align-items: start;
+}
+.row-release .copy { padding-top: clamp(48px, calc(15vw - 105px), 112px); }
+.row-release .art img { width: 100%; }
+.row-downloads {
+  margin-top: clamp(40px, calc(26vw - 157px), 220px);
+  display: grid; grid-template-columns: 1fr 1fr; column-gap: 5.5%; align-items: start;
+}
+.row-downloads .copy { padding-top: clamp(0px, calc(21.9vw - 268px), 47px); }
+.row-downloads img { width: 100%; }
+.row-ministry {
+  margin-top: clamp(32px, calc(270px - 19vw), 75px);
+  display: grid; grid-template-columns: 1fr 1fr; column-gap: 5.5%; align-items: center;
+}
+.row-ministry img { width: 100%; max-width: 418px; justify-self: end; }
+.row-ministry p { max-width: 320px; margin-top: 70px; }
+.scripture { width: 855px; max-width: 100%; margin: 90px auto 0; text-align: center; font-size: 18px; line-height: 27.2px; }
+.scripture blockquote { margin: 0; font-style: italic; }
+.scripture cite { display: block; font-style: normal; font-weight: 700; }
+
+/* ---------- Subpages (desktop) ---------- */
+.page { padding-top: clamp(30px, calc(8.65vw - 48px), 77px); }
+
+/* About */
+.about-hero { margin-top: 31px; width: 100%; }
+.believe {
+  margin-top: clamp(40px, 6vw, 86px);
+  margin-left: calc(-1 * var(--gutter));
+  display: grid; grid-template-columns: 27.9vw 1fr; column-gap: 50px; align-items: start;
+  padding-right: 30px;
+}
+.believe img { width: 100%; }
+.faq { margin-top: 29px; padding-bottom: 20px; }
+.faq h2 { margin-bottom: 21px; }
+.faq details { border-bottom: 1px solid var(--ink); padding: 10px 20px 10px 0; margin-bottom: 5px; }
+.faq summary {
+  list-style: none; cursor: pointer; position: relative; padding-right: 50px;
+  font-size: 18px; line-height: 22px; font-weight: 700; color: var(--ink-3);
+  transition: color .3s;
+}
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after {
+  content: ""; position: absolute; right: -6px; top: 4px; width: 14px; height: 14px;
+  background:
+    linear-gradient(var(--current), var(--current)) center / 14px 1.5px no-repeat,
+    linear-gradient(var(--current), var(--current)) center / 1.5px 14px no-repeat;
+  transition: transform .4s ease-in-out;
+}
+.faq details.is-open summary { color: #333; }
+.faq details.is-open summary::after { transform: rotate(45deg); }
+.faq summary:hover { color: var(--ink); }
+.faq .answer { overflow: hidden; }
+.faq .answer-inner { padding-top: 20px; max-width: 900px; }
+.faq .answer-inner p { padding-bottom: 1em; }
+.faq .answer-inner p:last-child { padding-bottom: 0; }
+
+/* Events */
+.events-page { padding-bottom: 40px; }
+.event-poster { display: block; width: 57.8%; margin: clamp(40px, 4vw, 58px) auto 0; transition: opacity .3s; }
+.event-poster:hover { opacity: .9; }
+.event-poster img { width: 100%; }
+.event-meta { text-align: center; margin-top: 18px; }
+
+/* Resources */
+.discography { margin-top: 30px; }
+.release { display: grid; grid-template-columns: 22.4% 1fr; column-gap: 50px; align-items: center; margin-bottom: 31px; }
+.release img { width: 100%; }
+.release h3 { font-size: 18px; line-height: 22px; font-weight: 700; padding-bottom: 10px; border-bottom: 1px solid var(--ink); margin-bottom: 18px; }
+.release ul { list-style: none; margin: 0; padding: 0; columns: 3 160px; column-gap: 50px; }
+.release li { break-inside: avoid; line-height: 22px; padding-bottom: 16px; }
+.release li a { text-decoration: none; font-weight: 700; color: var(--ink-2); transition: opacity .4s ease-in-out; }
+.release li a:hover { opacity: .7; }
+
+/* Store */
+.notice { margin-top: 56px; font-size: 30px; line-height: 36px; font-weight: 700; }
+.notice strong { display: block; text-transform: uppercase; margin-bottom: 20px; }
+.products { list-style: none; margin: 64px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); column-gap: 3.8%; row-gap: 46px; }
+.product img { width: 100%; aspect-ratio: 1; object-fit: cover; }
+.product h3 { font-size: 18px; line-height: 20px; font-weight: 400; margin-top: 17px; }
+.product .price { color: var(--ink-3); font-size: 17px; margin-top: 10px; }
+.product .btn-link { margin-top: 2px; }
+
+/* Contact */
+.contact-row { margin-top: 20px; display: grid; grid-template-columns: 57% 1fr; column-gap: 50px; align-items: center; padding-bottom: 60px; }
+.contact-row img { width: 100%; }
+.contact-row address { font-style: normal; margin-top: 16px; }
+
+/* Song page */
+.song-head { display: grid; grid-template-columns: 22.4% 1fr; column-gap: 50px; align-items: end; margin-top: 30px; }
+.song-head img { width: 100%; }
+.song-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 22px; margin-top: 10px; }
+.song-tools button {
+  font: 700 17px/29px Cardo, Georgia, serif; color: var(--ink-2); background: none; border: 0; padding: 0; cursor: pointer;
+  transition: all .3s;
+}
+.song-tools button:hover, .song-tools button[aria-pressed="true"] { background: #030303; color: #fff; padding: 0 5px; opacity: .9; }
+.song-tools .btn-link { margin: 0; }
+.lyrics { margin: 40px 0 60px; font-size: 18px; line-height: 1.8; min-height: 60vh; } /* room for lyrics that load after the page, so the footer does not jump */
+.lyrics .para { margin-bottom: 1.8em; }
+.lyrics .para-chorus { padding-left: 1em; border-left: 2px solid currentColor; }
+.lyrics .line-label { font-style: italic; opacity: .75; }
+.lyrics.with-chords .line { line-height: 1.35; margin-bottom: .45em; }
+.lyrics .pair { display: inline-flex; flex-direction: column; vertical-align: bottom; }
+.lyrics .pair .lyric { white-space: pre; }
+.lyrics .chord { font-weight: 700; color: var(--focus); font-size: 15px; min-height: 1.3em; padding-right: .35em; }
+.key-pick { display: inline-flex; align-items: center; gap: 8px; font-size: 16px; }
+.key-pick[hidden] { display: none; }
+.key-pick select { width: auto; font: inherit; padding: 2px 6px; border: 1px solid currentColor; background: transparent; color: inherit; }
+.song-tools button[hidden] { display: none; }
+
+/* ---------- Footer ---------- */
+.site-footer { padding: 4vw 0 4vw; }
+.site-footer .note { padding: 2vw 0; font-size: 13.5px; line-height: 27.2px; font-weight: 700; font-style: italic; text-align: center; }
+.footer-bar { border-top: 2px solid var(--ink); padding: 2vw 0; display: flex; justify-content: space-between; align-items: center; gap: 24px; }
+.footer-nav ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 22px; }
+.social { list-style: none; margin: 0 11px 0 0; padding: 0; display: flex; gap: 10px; }
+.social a { display: block; width: 30px; height: 30px; border-radius: 6px; background: #3b3b3b; color: #f2f0eb; transition: opacity .4s ease-in-out; }
+.social a:hover { opacity: .7; }
+.social svg { width: 30px; height: 30px; display: block; }
+
+/* Small laptops: keep the subpage wordmark clear of the nav */
+@media (min-width: 981px) and (max-width: 1240px) {
+  .header-logo + .main-nav ul { justify-content: flex-end; padding-right: var(--gutter); gap: 32px; }
+}
+
+/* ---------- Tablet and below (<= 980px) ---------- */
+@media (max-width: 980px) {
+  body { padding-top: 0; }
+  .site-header, .site-header.scrolled { position: relative; height: 80px; box-shadow: none; }
+  .site-header.scrolled .header-logo { transform: none; }
+  .header-logo { left: 10%; top: 3px; }
+
+  .menu-toggle {
+    display: block; position: absolute; right: calc(10% - 6px); top: 18px; width: 44px; height: 44px;
+    background: none; border: 0; padding: 6px; cursor: pointer; color: var(--ink-2);
+  }
+  .menu-toggle svg { width: 32px; height: 32px; display: block; }
+  .main-nav ul,
+  .header-logo + .main-nav ul {
+    position: absolute; top: 80px; left: 10%; right: 10%; z-index: 60;
+    display: block; padding: 0 5%; gap: 0;
+    background: var(--bg); border-top: 3px solid var(--ink-2); box-shadow: 0 2px 5px rgba(0, 0, 0, .1);
+    overflow: hidden;
+  }
+  .main-nav ul:not(.open):not(.animating) { display: none; }
+  .main-nav li:first-child { padding-top: 16px; }
+  .main-nav li:last-child { padding-bottom: 16px; }
+  .main-nav li a { display: block; font-size: 14px; padding: 10px 5%; border-bottom: 1px solid rgba(0, 0, 0, .03); }
+
+  .logo { margin-top: 29px; }
+  h1 { font-size: 100px; }
+  .row-release, .row-downloads, .row-ministry { grid-template-columns: 1fr; }
+  .row-release { margin-top: 80px; }
+  .row-release .copy, .row-downloads .copy { padding-top: 0; }
+  .row-release .art { margin-top: 57px; }
+  .row-downloads { margin-top: 50px; }
+  .row-downloads img { margin-top: 30px; }
+  .row-ministry { margin-top: 30px; }
+  .row-ministry img { justify-self: start; }
+  .row-ministry p { max-width: none; margin-top: 20px; }
+  .scripture { margin-top: 85px; }
+
+  .page { padding-top: 30px; }
+  .believe { margin-left: 0; padding-right: 0; margin-top: 50px; grid-template-columns: 1fr; row-gap: 30px; }
+  .release { grid-template-columns: 1fr; row-gap: 30px; margin-bottom: 50px; }
+  .products { grid-template-columns: 1fr 1fr; column-gap: 4%; }
+  .contact-row { margin-top: 0; grid-template-columns: 1fr; row-gap: 30px; }
+  .event-poster { width: 100%; margin-top: 60px; }
+  .song-head { grid-template-columns: 1fr; row-gap: 20px; }
+  .song-head img { max-width: 360px; }
+
+  .site-footer { padding: 50px 0 30px; }
+  .site-footer .note { padding: 30px 0; }
+  .footer-bar { padding: 30px 0; }
+}
+
+/* ---------- Phone (< 768px) ---------- */
+@media (max-width: 767px) {
+  .logo span { font-size: 40px; line-height: 94px; }
+  .logo { margin-top: 29px; }
+  h1 { font-size: 65px; }
+  .row-ministry img { max-width: 418px; }
+  .notice { font-size: 25px; line-height: 30px; }
+  .products { column-gap: 3.8%; row-gap: 30px; }
+  .footer-bar { flex-direction: column; align-items: flex-start; }
+  .social { margin: 0; }
+}
+
+/* ---------- Small phone (< 480px) ---------- */
+@media (max-width: 479px) {
+  h2 { font-size: 25px; line-height: 30px; }
+  h2 .rule.long { width: 90px; }
+  .header-logo span { font-size: 30px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+}
+
+/* ---------- Language switch (RW | EN) ---------- */
+.lang-switch {
+  position: absolute; right: var(--gutter); top: 26px;
+  display: flex; align-items: center; gap: 8px;
+  font-size: 15px; font-weight: 700; line-height: 1; color: var(--current);
+  transition: top .4s ease-in-out;
+}
+.site-header.scrolled .lang-switch { top: 21px; }
+.lang-switch a { color: var(--current); text-decoration: none; padding: 4px 2px; transition: opacity .4s ease-in-out; }
+.lang-switch a:hover { opacity: .7; }
+.lang-switch a[aria-current="true"] { color: var(--ink); text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 1.5px; }
+.lang-switch abbr { text-decoration: none; }
+@media (min-width: 981px) and (max-width: 1240px) {
+  .main-nav ul { gap: 40px; }
+  .header-logo + .main-nav ul { padding-right: calc(var(--gutter) + 90px); gap: 28px; }
+}
+@media (max-width: 980px) {
+  .lang-switch { right: calc(10% + 48px); top: 32px; }
+}
+@media (min-width: 981px) and (max-width: 1100px) {
+  .header-logo span { font-size: 30px; }
+  .header-logo + .main-nav ul { gap: 22px; }
+}
+@media (max-width: 400px) {
+  .header-logo span { font-size: 24px; }
+  .lang-switch { font-size: 14px; gap: 5px; right: calc(10% + 44px); }
+}
+
+@media print {
+  .site-header, .site-footer, .skip-link, .song-tools { display: none !important; }
+  .page { padding-top: 0 !important; }
+  .song-head { grid-template-columns: 90px 1fr; column-gap: 20px; margin-top: 0; }
+  .lyrics { margin: 20px 0 0; font-size: 13pt; }
+  .lyrics .chord { color: #000; }
+  .lyrics .para { break-inside: avoid; }
+}

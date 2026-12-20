@@ -1,0 +1,20 @@
+{
+  "rw": {
+    "title": "The Darkness Has Not Overcome",
+    "type": "single",
+    "year": 2025,
+    "cover": "/assets/covers/the-darkness-has-not-overcome.svg",
+    "songs": [
+      "the-darkness-has-not-overcome"
+    ]
+  },
+  "en": {
+    "title": "The Darkness Has Not Overcome",
+    "type": "single",
+    "year": 2025,
+    "cover": "/assets/covers/the-darkness-has-not-overcome.svg",
+    "songs": [
+      "the-darkness-has-not-overcome"
+    ]
+  }
+}

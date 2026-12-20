@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1332 740" role="img" aria-label="Carols by Candlelight, Saturday 19 December 2026, 7pm. Hosted by Light of Christ Group.">
+<defs><radialGradient id="p" cx="70%" cy="30%" r="80%"><stop offset="0" stop-color="#3c5470"/><stop offset="1" stop-color="#1b2636"/></radialGradient>
+<radialGradient id="f" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffd98a" stop-opacity=".85"/><stop offset="1" stop-color="#ffd98a" stop-opacity="0"/></radialGradient>
+<g id="c"><circle r="70" fill="url(#f)"/><path d="M0 -26 C10 -12 10 -2 0 8 C-10 -2 -10 -12 0 -26Z" fill="#ffe7b0"/><rect x="-11" y="10" width="22" height="90" fill="#efe6d4"/></g></defs>
+<rect width="1332" height="740" fill="url(#p)"/>
+<text x="110" y="250" font-family="Mr Dafoe, cursive" font-size="120" fill="#f2f0eb">Carols</text>
+<text x="118" y="330" font-family="Cardo, Georgia, serif" font-size="44" letter-spacing="6" fill="#e9c88a">BY CANDLELIGHT</text>
+<text x="118" y="430" font-family="Cardo, Georgia, serif" font-size="34" fill="#f2f0eb">Saturday 19 December 2026 · 7pm</text>
+<text x="118" y="480" font-family="Cardo, Georgia, serif" font-size="26" font-style="italic" fill="#c9d1dc">Hosted by Light of Christ Group</text>
+<use href="#c" x="900" y="430"/><use href="#c" x="1010" y="390"/><use href="#c" x="1120" y="450"/>
+</svg>

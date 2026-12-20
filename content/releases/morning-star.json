@@ -1,0 +1,30 @@
+{
+  "rw": {
+    "title": "Morning Star (Live)",
+    "type": "album",
+    "year": 2026,
+    "cover": "/assets/covers/morning-star.svg",
+    "songs": [
+      "morning-star",
+      "shine-in-me",
+      "children-of-the-light",
+      "you-called-us-out-of-darkness",
+      "the-word-became-flesh",
+      "christ-whose-glory-fills-the-skies"
+    ]
+  },
+  "en": {
+    "title": "Morning Star (Live)",
+    "type": "album",
+    "year": 2026,
+    "cover": "/assets/covers/morning-star.svg",
+    "songs": [
+      "morning-star",
+      "shine-in-me",
+      "children-of-the-light",
+      "you-called-us-out-of-darkness",
+      "the-word-became-flesh",
+      "christ-whose-glory-fills-the-skies"
+    ]
+  }
+}

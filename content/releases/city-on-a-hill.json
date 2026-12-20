@@ -1,0 +1,20 @@
+{
+  "rw": {
+    "title": "City on a Hill",
+    "type": "single",
+    "year": 2023,
+    "cover": "/assets/covers/city-on-a-hill.svg",
+    "songs": [
+      "city-on-a-hill"
+    ]
+  },
+  "en": {
+    "title": "City on a Hill",
+    "type": "single",
+    "year": 2023,
+    "cover": "/assets/covers/city-on-a-hill.svg",
+    "songs": [
+      "city-on-a-hill"
+    ]
+  }
+}

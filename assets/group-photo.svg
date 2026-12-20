@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 836 1072" role="img" aria-label="Light of Christ Group leading worship">
+  <defs><linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbfaf7"/><stop offset=".42" stop-color="#e9e5dc"/><stop offset=".43" stop-color="#2b2a28"/><stop offset="1" stop-color="#161513"/></linearGradient></defs>
+  <rect width="836" height="1072" fill="url(#b)"/>
+  <g fill="#3a3733"><circle cx="230" cy="560" r="44"/><rect x="180" y="610" width="100" height="300" rx="30"/><circle cx="420" cy="540" r="46"/><rect x="368" y="592" width="104" height="320" rx="30"/><circle cx="610" cy="565" r="44"/><rect x="560" y="615" width="100" height="295" rx="30"/></g>
+  <rect x="0" y="910" width="836" height="162" fill="#0d0c0b"/>
+</svg>

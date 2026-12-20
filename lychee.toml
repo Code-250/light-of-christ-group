@@ -1,0 +1,17 @@
+# lychee link checker: run with `npm run check:links` (after `npm run build`) and in CI.
+# Checks every link in dist/: internal pages, song links, images, and external sites.
+include_fragments = "full"
+max_retries = 3
+timeout = 20
+accept = ["200..=299", "429"]   # 429 = rate-limited, not broken
+exclude = [
+  # Social sites block automated checkers; they answer 400/403/999 even when the link works.
+  "^https://(www\\.)?(facebook|instagram|x|twitter|linkedin)\\.com",
+  "^https://open\\.spotify\\.com",
+  "^https://music\\.apple\\.com",
+  # hreflang alternates point at the live site; the same pages are checked locally via relative links.
+  "^https://code-250\\.github\\.io/light-of-christ-group/",
+  # Font host roots are preconnect hints, not pages.
+  "^https://fonts\\.(googleapis|gstatic)\\.com/?$",
+]
+exclude_path = ["(^|/)admin/"]

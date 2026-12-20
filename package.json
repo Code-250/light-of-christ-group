@@ -1,0 +1,24 @@
+{
+  "name": "light-of-christ-group",
+  "private": true,
+  "type": "module",
+  "description": "Light of Christ Group website: static site, Sveltia CMS content, ChordSheetJS build.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "dev": "node scripts/build.mjs && python3 -m http.server 8080 --directory dist",
+    "check:links": "lychee --config lychee.toml --root-dir \"$PWD/dist\" dist",
+    "check:lighthouse": "lhci autorun",
+    "check": "npm test && npm run build && npm run check:links && npm run check:lighthouse"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@lhci/cli": "^0.18.0",
+    "ajv": "^8.20.0",
+    "ajv-formats": "^3.0.1",
+    "chordsheetjs": "^18.0.0",
+    "yaml": "^2.9.1"
+  }
+}
