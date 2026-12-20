@@ -103,9 +103,16 @@ collections:
         i18n: duplicate
       - name: cover
         label: Cover image
-        hint: Square image, under 400 KB (JPG, PNG, WebP or SVG).
+        hint: Any photo works. It is cropped to a square from the centre and made smaller automatically when you upload it.
         widget: image
         i18n: duplicate
+        media_libraries:
+          default:
+            config:
+              # Shrink uploads for slow mobile data: 600×600 WebP, centre-cropped (a screenshot was 669 KB).
+              transformations:
+                raster_image: { format: webp, quality: 80, width: 600, height: 600, fit: cover }
+                svg: { optimize: true }
       - name: songs
         label: Songs (in order) / Indirimbo
         widget: relation

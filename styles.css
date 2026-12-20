@@ -172,7 +172,7 @@ h2 em { font-style: italic; }
 /* Resources */
 .discography { margin-top: 30px; }
 .release { display: grid; grid-template-columns: 22.4% 1fr; column-gap: 50px; align-items: center; margin-bottom: 31px; }
-.release img { width: 100%; }
+.release img { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; } /* any upload shows as a square, never squashed */
 .release h3 { font-size: 18px; line-height: 22px; font-weight: 700; padding-bottom: 10px; border-bottom: 1px solid var(--ink); margin-bottom: 18px; }
 .release ul { list-style: none; margin: 0; padding: 0; columns: 3 160px; column-gap: 50px; }
 .release li { break-inside: avoid; line-height: 22px; padding-bottom: 16px; }
@@ -195,7 +195,7 @@ h2 em { font-style: italic; }
 
 /* Song page */
 .song-head { display: grid; grid-template-columns: 22.4% 1fr; column-gap: 50px; align-items: end; margin-top: 30px; }
-.song-head img { width: 100%; }
+.song-head img { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; }
 .song-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 22px; margin-top: 10px; }
 .song-tools button {
   font: 700 17px/29px Cardo, Georgia, serif; color: var(--ink-2); background: none; border: 0; padding: 0; cursor: pointer;
