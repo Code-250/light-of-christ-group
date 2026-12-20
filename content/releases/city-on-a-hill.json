@@ -1,7 +1,7 @@
 {
   "rw": {
     "title": "Ubuzima",
-    "type": "single",
+    "type": "album",
     "year": 2024,
     "cover": "/assets/covers/Screenshot 2026-12-20 at 19.30.55.png",
     "songs": [
@@ -10,7 +10,7 @@
   },
   "en": {
     "title": "Ubuzima",
-    "type": "single",
+    "type": "album",
     "year": 2024,
     "cover": "/assets/covers/Screenshot 2026-12-20 at 19.30.55.png",
     "songs": [
